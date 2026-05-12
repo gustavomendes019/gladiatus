@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: url('../img/mobile.jpg');
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    background-position-x: center;
+}
+nav{
+    width: 100%;
+    height: 7vh;
+    float: left;
+    background: linear-gradient(90deg, #263552,#02487E);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    height: 80vh;
+    width: 90%;
+    background: #D5C69A;
+    float: left;
+    margin-left: 5%;
+    margin-top: 10vh;
+}
+label{
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    color: #612d04;
+    width: 100%;
+    float: left;
+    margin-top: 4vh;
+    text-indent: 10%;
+}
+input[type=text],input[type=password]{
+    width: 80%;
+    height: 4vh;
+    float: left;
+    margin-left: 10%;
+    outline: none;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 1rem;
+    text-indent: 5%;
+}
+input[type=text],input[type=password]:focus{
+    background: #612d04;
+    color: white;
+}
+#log-aut{
+    width: 100%;
+    float: left;
+    margin-top: 2vh;
+}
+#log-aut input{
+    float: left;
+    margin-left: 10%;
+}
+#log-aut label{
+    font-weight: normal;
+    font-size: 0.8rem;
+    color: black;
+    float: left;
+    margin-left: 0;
+    margin-top: 0;
+    width: 50%;
+    text-indent: 2%;
+
+}
+#termos{
+    width: 80%;
+    float: left;
+    margin-left: 10%;
+    margin-top: 1vh;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-size: 0.8rem;
+}
